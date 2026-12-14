@@ -1,0 +1,10 @@
+# Data Sources, Licences and Terms of Use Verification
+
+All datasets were downloaded on **14 December 2026** and stored unchanged in `raw/`.
+
+| Dataset | Publisher & Portal | Direct URL | Licence | Terms of Use Check |
+| :--- | :--- | :--- | :--- | :--- |
+| **Monthly tourist flows in Lombardy provinces** (`Flussi_turistici_per_mese_nelle_province_lombarde_20261214.csv`) | PoliS-Lombardia / ISTAT via **Open Data Regione Lombardia** | https://www.dati.lombardia.it/Turismo/Flussi-turistici-per-mese-nelle-province-lombarde/xzck-giqt | **CC BY 4.0** | Checked [Terms of Use](https://www.dati.lombardia.it/nominative-terms-of-use): allows reuse, creation of derivative works (charts), and republication with attribution. |
+| **Tourist arrivals and overnight stays by municipality** (`1_serie_storica.xlsx`, `2_dati_comunali.xlsx`, `3_dati_provinciali_per_provenienza.xlsx`) | **ISTAT** (*IstatData* – Movimento dei clienti negli esercizi ricettivi) | https://esploradati.istat.it/ | **CC BY 4.0** | Checked [ISTAT Legal Notes](https://www.istat.it/note-legali/): permits reuse, modification, and creation of derivative works provided the source (*Fonte: Istat*) is cited. |
+| **Resident population on 1 January (2023–2026)** (8 CSV files for Lombardy and Veneto) | **ISTAT** (*Demo ISTAT*) | https://demo.istat.it/app/?i=POS | **CC BY 4.0** | Covered by [ISTAT Legal Notes](https://www.istat.it/note-legali/): reuse and derivative works allowed with attribution. |
+| **Administrative boundaries (2026, generalised)** (`ProvCM01012026_g`, `Com01012026_g`) | **ISTAT** (*Basi territoriali*) | https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/ | **CC BY 4.0** | Covered by [ISTAT Legal Notes](https://www.istat.it/note-legali/): reuse and derivative map rendering allowed with attribution. |
