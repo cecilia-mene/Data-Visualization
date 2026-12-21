@@ -1,0 +1,8 @@
+edizione,anno,utenti_unici,squadre_iscritte,leghe,artista_vincitore,punteggio_artista_vincitore,punteggio_vincitore,note;
+Edizione Zero,2020,47,47,1,Piero Pelù,220,655.0,Edizione sperimentale locale; 1 squadra per utente
+1ª,2021,46962,46962,2,Måneskin,315,1325.0,1 squadra per utente; verificare punteggio squadra vincitrice direttamente su Wikipedia
+2ª,2022,500012,500012,24042,Emma,525,2200.0,1 squadra per utente;
+3ª,2023,1991330,4212694,277854,Marco Mengoni,670,2696.0,Cambio regola: possibili più squadre per utente;
+4ª,2024,2870592,4201022,491994,La Sad,486,2395.0,Più squadre per utente;
+5ª,2025,3500000,5096123,744000,Olly,475,2447.0,Utenti unici approssimati (~3.500.000 sulla fonte);
+6ª,2026,3000000,4021544,635000,LDA & AKA 7even,780,3226.0,Utenti unici approssimati (~3.000.000 sulla fonte); solo per contesto (ISTAT fermo al 2025)

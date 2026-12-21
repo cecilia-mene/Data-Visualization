@@ -1,18 +1,24 @@
-# Tourism Pressure and Overtourism: Metropolis vs Alpine Municipalities (Milano–Cortina 2026)
+# Festival di Sanremo, FantaSanremo e turismo in città (2015–2025)
 
-This repository contains the raw data, data transformations, methodology, and chart data for the **Data Visualization** individual project work.
+Progetto di Data Visualization dedicato all'analisi dell'evoluzione del **Festival di Sanremo** nel periodo **2015–2025**, mettendo a confronto tre dimensioni:
+1. l'impatto **turistico reale** sul Comune di Sanremo (arrivi, presenze e tipologia di strutture ricettive);
+2. la **popolarità mediatica e digitale** (ascolti TV, share e interesse di ricerca su Google Trends);
+3. il ruolo dell'avvento del **FantaSanremo** (dal 2020 in poi) come fenomeno partecipativo digitale.
 
-## Research Questions
-* **Q1 (Primary):** Which Olympic territories (comparing Milan with Lombardy and Veneto mountain municipalities/provinces) recorded the highest tourism pressure index ($\text{Overnight stays} / \text{Resident population}$) in Q1 2026 compared to the pre-Olympic average (2023–2025)?
-* **Q2 (Secondary – Composition):** Did the share of foreign tourists change compared to domestic tourists, or did the Games simply replace traditional ski tourism?
-* **Q3 (Secondary – Accommodation type):** How is tourism pressure distributed between hotels (*esercizi alberghieri*) and non-hotel accommodation (*esercizi extra-alberghieri*, e.g., B&Bs, holiday rentals)?
+## Domande di ricerca
 
-## Repository Structure
-* `raw/` — Original files downloaded directly from official portals (ISTAT and Regione Lombardia), kept completely unchanged.
-* `sources/` — Detailed documentation of every data source, download date, licence, and Terms of Use verification (`sources/README.md`).
-* `transformations/` — Scripts used to clean, filter, merge datasets via ISTAT administrative codes, and compute the tourism pressure index, along with the resulting merged CSV files.
-* `charts/` — Final aggregated datasets behind each chart and exported chart images.
-* `ai-conversations/` — Records of AI tool interactions used during the workflow (referenced in Appendix A of the project PDF).
+* **Q1 – Turismo reale:** Come sono cambiati gli arrivi e le presenze turistiche (e il peso tra esercizi alberghieri ed extra-alberghieri) a Sanremo dal 2015 al 2025?
+* **Q2 – Media vs. territorio:** La crescita di share TV e interesse digitale negli stessi anni si riflette in un aumento proporzionale delle presenze turistiche in città?
+* **Q3 – Effetto FantaSanremo:** Dal periodo di esplosione del gioco (2020–2022) al 2025 si osserva uno scalino più marcato nello share e nell'interesse digitale rispetto al periodo 2015–2019?
 
-## Licence
-The original code, documentation, and visualisations in this repository are licensed under **CC BY 4.0** (compatible with the CC BY 4.0 licences of all underlying ISTAT and Regione Lombardia datasets).
+## Struttura della repository
+
+```text
+Data-Visualization/
+├── README.md                  # Panoramica del progetto, domande Q1–Q3 e metodo
+├── raw/                       # Dati originali scaricati, mai modificati
+├── sources/
+│   └── README.md              # URL, data di download, licenze e limiti delle fonti
+├── transformations/           # Copie di lavoro (v2, v3...), script di pulizia e CSV uniti
+├── charts/                    # Grafici finali e relativi CSV aggregati
+└── ai-conversations/          # Link/trascrizioni delle chat AI (Appendix A)
