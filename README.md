@@ -1,24 +1,24 @@
-# Festival di Sanremo, FantaSanremo e turismo in città (2015–2025)
+# Sanremo Music Festival, FantaSanremo, and City Tourism (2015–2025)
 
-Progetto di Data Visualization dedicato all'analisi dell'evoluzione del **Festival di Sanremo** nel periodo **2015–2025**, mettendo a confronto tre dimensioni:
-1. l'impatto **turistico reale** sul Comune di Sanremo (arrivi, presenze e tipologia di strutture ricettive);
-2. la **popolarità mediatica e digitale** (ascolti TV, share e interesse di ricerca su Google Trends);
-3. il ruolo dell'avvento del **FantaSanremo** (dal 2020 in poi) come fenomeno partecipativo digitale.
+A Data Visualization project analyzing the evolution of the **Sanremo Music Festival** over the **2015–2025** period, comparing three dimensions:
+1. the **real tourism impact** on the Municipality of Sanremo (arrivals, overnight stays, and types of accommodation facilities);
+2. **media and digital popularity** (TV ratings, audience share, and Google Trends search interest);
+3. the role of the rise of **FantaSanremo** (from 2020 onward) as a digital participatory phenomenon.
 
-## Domande di ricerca
+## Research Questions
 
-* **Q1 – Turismo reale:** Come sono cambiati gli arrivi e le presenze turistiche (e il peso tra esercizi alberghieri ed extra-alberghieri) a Sanremo dal 2015 al 2025?
-* **Q2 – Media vs. territorio:** La crescita di share TV e interesse digitale negli stessi anni si riflette in un aumento proporzionale delle presenze turistiche in città?
-* **Q3 – Effetto FantaSanremo:** Dal periodo di esplosione del gioco (2020–2022) al 2025 si osserva uno scalino più marcato nello share e nell'interesse digitale rispetto al periodo 2015–2019?
+* **Q1 – Real Tourism:** How have tourist arrivals and overnight stays (and the balance between hotel and non-hotel accommodations) changed in Sanremo from 2015 to 2025?
+* **Q2 – Media vs. Territory:** Is the growth in TV share and digital interest over these same years reflected in a proportional increase in real tourist overnight stays in the city?
+* **Q3 – FantaSanremo Effect:** From the period of the game's breakout growth (2020–2022) to 2025, is there a sharper jump in TV share and digital interest compared to the 2015–2019 period?
 
-## Struttura della repository
+## Repository Structure
 
 ```text
 Data-Visualization/
-├── README.md                  # Panoramica del progetto, domande Q1–Q3 e metodo
-├── raw/                       # Dati originali scaricati, mai modificati
+├── README.md                  # Project overview, research questions Q1–Q3, and methodology
+├── raw/                       # Original downloaded data, never modified
 ├── sources/
-│   └── README.md              # URL, data di download, licenze e limiti delle fonti
-├── transformations/           # Copie di lavoro (v2, v3...), script di pulizia e CSV uniti
-├── charts/                    # Grafici finali e relativi CSV aggregati
-└── ai-conversations/          # Link/trascrizioni delle chat AI (Appendix A)
+│   └── README.md              # URLs, download dates, licences, and data limitations
+├── transformations/           # Working copies (v2, v3...), cleaning scripts, and merged CSVs
+├── charts/                    # Final charts and corresponding aggregated CSVs
+└── ai-conversations/          # Links/transcripts of AI chats (Appendix A)
